@@ -1,0 +1,9 @@
+- insert:
+    - id: rag
+      name: dsh-plugin-rag
+      inject: []
+      config:
+        enableInjection: true
+        enableSkill: true
+        maxResults: 3
+        maxBytes: 4096

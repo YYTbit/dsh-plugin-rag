@@ -1,0 +1,15 @@
+{
+  "name": "dsh-plugin-rag",
+  "version": "0.1.0",
+  "description": "Local knowledge base RAG for DeepSeek Harness -- index project files and search for relevant context",
+  "type": "module", "main": "lib/index.js", "types": "lib/index.d.ts",
+  "exports": { ".": { "import": "./lib/index.js", "types": "./lib/index.d.ts" } },
+  "bin": { "rag": "lib/cli-rag.js" },
+  "files": ["lib", "cordis.patch.yml", "README.md"],
+  "scripts": { "build": "tsc", "prepare": "tsc", "prepublishOnly": "tsc" },
+  "keywords": ["dsh-plugin", "deepseek-harness", "rag", "search", "knowledge-base", "retrieval"],
+  "author": "YYTbit", "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/YYTbit/dsh-plugin-rag" },
+  "dsh": { "bundle": { "patch": "./cordis.patch.yml" } },
+  "devDependencies": { "@types/node": "^26.2.0", "typescript": "^5.7.0" }
+}
