@@ -1,6 +1,6 @@
 {
   "name": "dsh-plugin-rag",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Local knowledge base RAG for DeepSeek Harness -- index project files and search for relevant context",
   "type": "module", "main": "lib/index.js", "types": "lib/index.d.ts",
   "exports": { ".": { "import": "./lib/index.js", "types": "./lib/index.d.ts" } },

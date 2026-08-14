@@ -14,7 +14,7 @@ import { search } from './search.js'
 import type { IndexedDoc } from './indexer.js'
 
 export const name = 'rag'
-export const inject: string[] = []
+export const inject = ["systemPrompt"]
 
 export interface Config {
   /** Paths to index. Defaults to current working directory. */
